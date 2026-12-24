@@ -1,0 +1,251 @@
+{
+  "dataset": "leducduy412/seed-vii",
+  "version": 2,
+  "complete": true,
+  "files": {
+    "SEED-VII/emotion_label_and_stimuli_order.xlsx": {
+      "bytes": 9469,
+      "sha256": "14c06dcae80108f3ce60ac1935647e9f6cacc697a42706c89995bc4e3e93cd60"
+    },
+    "SEED-VII/eeg_features/1.mat": {
+      "bytes": 25961184,
+      "sha256": "722615f48bc4019df7ccc3d41d0a9decfcfe9c0ed45bc3e9f6b6df60c624723f"
+    },
+    "SEED-VII/eeg_features/2.mat": {
+      "bytes": 25961184,
+      "sha256": "89304e58da1dd1f3a6528c17e3aa495cd4cdf24648ca8b6ab1737240336b3ae9"
+    },
+    "SEED-VII/eeg_features/3.mat": {
+      "bytes": 25961184,
+      "sha256": "4d11d201976c4331b126dcd4491091f8c41219b442c1f62f39053596ec0dcb2a"
+    },
+    "SEED-VII/eeg_features/4.mat": {
+      "bytes": 25961184,
+      "sha256": "0aa0d0d5272282341ee7725545efdd09c31fccee216f5408125281373000a0e3"
+    },
+    "SEED-VII/eeg_features/5.mat": {
+      "bytes": 25961184,
+      "sha256": "49eb780cb6929b6a9a2e187810baa36f6b06f56607974184fd99d1c4eaba0914"
+    },
+    "SEED-VII/eeg_features/6.mat": {
+      "bytes": 25961184,
+      "sha256": "6ffaf2318832c264bcf18315e39a42434f4c6c36a87d8442825f4a3d0980cf15"
+    },
+    "SEED-VII/eeg_features/7.mat": {
+      "bytes": 25961184,
+      "sha256": "e3a1f4d0325776b112f1fcba58fca571e407111a46ef620f1cf45c9677509ac9"
+    },
+    "SEED-VII/eeg_features/8.mat": {
+      "bytes": 25961184,
+      "sha256": "46d3bbdb61313226d56f62ce95c7f659db82cd7616b4a8b8b68b21f42ca1136f"
+    },
+    "SEED-VII/eeg_features/9.mat": {
+      "bytes": 25961184,
+      "sha256": "12ef33807525902b4b28ebc74741937bc4e4769e69843cac6b7800d97e13cd07"
+    },
+    "SEED-VII/eeg_features/10.mat": {
+      "bytes": 25961184,
+      "sha256": "232df7c66a62665923f17dcf9bfbb458eef58efe9a43ec59d6a53d8f1f2aafaf"
+    },
+    "SEED-VII/eeg_features/11.mat": {
+      "bytes": 25961184,
+      "sha256": "2f78c625e5416eb401517f9c213ee58148d3dd87df8b6dea78234a283bdffb26"
+    },
+    "SEED-VII/eeg_features/12.mat": {
+      "bytes": 25961184,
+      "sha256": "96a018a1807ea8857e57b3fb7d28d95d72ecce59f1db0c28f5f056c9f6a47dca"
+    },
+    "SEED-VII/eeg_features/13.mat": {
+      "bytes": 25961184,
+      "sha256": "ef19f66eb167fd1619329f5caf274285050f393de8ade9817d8fe9ed03ba61a3"
+    },
+    "SEED-VII/eeg_features/14.mat": {
+      "bytes": 25961184,
+      "sha256": "e60a79d69ba7e26a31fc18f3b6b0169f8428565104597830ec11a627eea53c88"
+    },
+    "SEED-VII/eeg_features/15.mat": {
+      "bytes": 25976064,
+      "sha256": "e1abe21e2d40afd3690fe418944355dfe94c3208129cbf77d324aa9dc1dba263"
+    },
+    "SEED-VII/eeg_features/16.mat": {
+      "bytes": 25961184,
+      "sha256": "b338e22e9731a8e9c56b327e1523547e681b67f2bf240ae6d3779823c3b8f924"
+    },
+    "SEED-VII/eeg_features/17.mat": {
+      "bytes": 25961184,
+      "sha256": "bbae6da939bbdfaf329394f5373ecf1fee10c99ca55fc736ab176295955d5dfe"
+    },
+    "SEED-VII/eeg_features/18.mat": {
+      "bytes": 25961184,
+      "sha256": "f31be766a86e3b69007293432592be83709f5fd834c520135b47335953197443"
+    },
+    "SEED-VII/eeg_features/19.mat": {
+      "bytes": 25961184,
+      "sha256": "db7f8bc02f39cf1577b70216f6788ba42b3baaf8bc284580252d3b6d7463b448"
+    },
+    "SEED-VII/eeg_features/20.mat": {
+      "bytes": 25961184,
+      "sha256": "afc24649c2bd2194c778af682a84e76b41884167fcc4bd3936b284fa16869f05"
+    },
+    "EYE_features/EYE_features/1.mat": {
+      "bytes": 925176,
+      "sha256": "a57f4fe3cc6760d934d57ad43a774e44863a3acbd682bb415dad527834b5c76e"
+    },
+    "EYE_features/EYE_features/2.mat": {
+      "bytes": 925176,
+      "sha256": "da7eac5c14537763e225937e3204cb75144c06f20a14ec6b3310051b746b8876"
+    },
+    "EYE_features/EYE_features/3.mat": {
+      "bytes": 925176,
+      "sha256": "5587f75c8825783c88eba0c254cac5368ac07def4b1fe13048f21606a839c612"
+    },
+    "EYE_features/EYE_features/4.mat": {
+      "bytes": 925176,
+      "sha256": "04846f7ee7bd394f77cd8e345e6fb3b644a7a5d430c87a109b17ebd846171c77"
+    },
+    "EYE_features/EYE_features/5.mat": {
+      "bytes": 925176,
+      "sha256": "3e53f12d597d61698e70a30c249e7b46e4d18ed55cf234d018d7a0c1e6d780d7"
+    },
+    "EYE_features/EYE_features/6.mat": {
+      "bytes": 925176,
+      "sha256": "f532da662df860f477c1ade731761de3f75acaf8f70070d8dc6516228f8de508"
+    },
+    "EYE_features/EYE_features/7.mat": {
+      "bytes": 925176,
+      "sha256": "1a997f8817ffa5b526c6d445ace5246adcea9156ae09e9f1a36c1deb5ee326d6"
+    },
+    "EYE_features/EYE_features/8.mat": {
+      "bytes": 925176,
+      "sha256": "964ad5075d017fef55f57b20a23782a2b28b3ddc57e36d543885dd0e62dbd927"
+    },
+    "EYE_features/EYE_features/9.mat": {
+      "bytes": 925176,
+      "sha256": "2e12c9b6ef4135b65b17b8934605818ba36c7a14b4ca42b2686c99980e851a9c"
+    },
+    "EYE_features/EYE_features/10.mat": {
+      "bytes": 925176,
+      "sha256": "e87c3e5b23f664b1e7b4a840acaadd1adaa611cc997383c907aae967d0e98c64"
+    },
+    "EYE_features/EYE_features/11.mat": {
+      "bytes": 925176,
+      "sha256": "2813f7066e5056572185261cd23c6e85910bff7d4d36270dff0f204b5527ec22"
+    },
+    "EYE_features/EYE_features/12.mat": {
+      "bytes": 925176,
+      "sha256": "6eb09ec9ed0aa8a33f5d06f5c4e1bef477efe4ee11561234874a77e1023fb660"
+    },
+    "EYE_features/EYE_features/13.mat": {
+      "bytes": 925176,
+      "sha256": "8d226a2dba0bfcaad5494807787a3f754acdf31ce907eea7f5ddeda901809073"
+    },
+    "EYE_features/EYE_features/14.mat": {
+      "bytes": 925176,
+      "sha256": "00707c1dcba74d6f5d057a2d947e1939fe5265e459addcfeaa011748d816f9e7"
+    },
+    "EYE_features/EYE_features/15.mat": {
+      "bytes": 925704,
+      "sha256": "e104bf6617441db3c29dbbbbd1119865e4815d032cd3d0ee3ca1300d7003c53b"
+    },
+    "EYE_features/EYE_features/16.mat": {
+      "bytes": 925176,
+      "sha256": "7d8f6fa8d450d40852bfa1773b3b4187349e9c86efff3ec181f694c744287505"
+    },
+    "EYE_features/EYE_features/17.mat": {
+      "bytes": 925176,
+      "sha256": "0018669d9d218e973d734fda8fb9c4d4ef1e5891dfe007174a5a13481a57a9d6"
+    },
+    "EYE_features/EYE_features/18.mat": {
+      "bytes": 925176,
+      "sha256": "afb154c6c3683c37e8c933502c2eab8dd92c81ba94cbd90d5ad978117cee33c0"
+    },
+    "EYE_features/EYE_features/19.mat": {
+      "bytes": 925176,
+      "sha256": "c68d38f7417a53849d6d361d5e4dc7778f85b00c0a600ee4e9b8762cc0688984"
+    },
+    "EYE_features/EYE_features/20.mat": {
+      "bytes": 925176,
+      "sha256": "f2eb2a57d35bc90d8a4da83dcd29c2db82e8118fde1eb8c69afc717883c692cd"
+    },
+    "SEED-VII/continuous_labels/1.mat": {
+      "bytes": 32504,
+      "sha256": "b56e3d5a8f7934b60566a69aa8f98b46c66062ef47e87cc07db81026b2d17997"
+    },
+    "SEED-VII/continuous_labels/2.mat": {
+      "bytes": 32504,
+      "sha256": "edce9495eab9205c54ce5877fb4b07a76fec3e3cac8a769cc5484936715c18e2"
+    },
+    "SEED-VII/continuous_labels/3.mat": {
+      "bytes": 32504,
+      "sha256": "d2e2ae0294182ed8db2de7591e95e531b8797043e7497c34c52b1d41d24c7dfb"
+    },
+    "SEED-VII/continuous_labels/4.mat": {
+      "bytes": 32504,
+      "sha256": "c347045ededd9803d1d98287aa510ac4eb90687521bc1657217adbf822675a4a"
+    },
+    "SEED-VII/continuous_labels/5.mat": {
+      "bytes": 32504,
+      "sha256": "eeb55a642c6606581a0657ff4c7a4745697df07bf4912e0eedfcb44c520e5c6d"
+    },
+    "SEED-VII/continuous_labels/6.mat": {
+      "bytes": 32504,
+      "sha256": "48c5728a6f7ccb0a9a2ca4c607b72568312edfbc26a272ef1509d6559ee8b468"
+    },
+    "SEED-VII/continuous_labels/7.mat": {
+      "bytes": 32504,
+      "sha256": "e4b9d4cd9778fd34fa334738c043fb355b419a05177c888077d251f0ff2e2fc9"
+    },
+    "SEED-VII/continuous_labels/8.mat": {
+      "bytes": 32504,
+      "sha256": "e26b5cfdf9d15063ffb42f17d8ba08e937c4bbc3cf6e63f0bcaa80909f750471"
+    },
+    "SEED-VII/continuous_labels/9.mat": {
+      "bytes": 32504,
+      "sha256": "59a509e2d5d68975131bb69a39b6a15c6c47246a85ed45df858e4198b5f4f506"
+    },
+    "SEED-VII/continuous_labels/10.mat": {
+      "bytes": 32504,
+      "sha256": "503c072bfb4eabc528684d47db3bd99f28998f2a22e8b0fa8123653a605f8220"
+    },
+    "SEED-VII/continuous_labels/11.mat": {
+      "bytes": 32504,
+      "sha256": "0555b9eaebb46ab64f80bb78fba01631ee06fa19f31cdc8b8cc0b460b9da3f29"
+    },
+    "SEED-VII/continuous_labels/12.mat": {
+      "bytes": 32504,
+      "sha256": "e51b08b38c3b23f120a3b4c92d0b1def45c1c8dcca93cf0b3cd96f763271c0c6"
+    },
+    "SEED-VII/continuous_labels/13.mat": {
+      "bytes": 32504,
+      "sha256": "75dd8918574719a0f3e23404f0c979c29de8fc2d0add6a1b357622d9d5635046"
+    },
+    "SEED-VII/continuous_labels/14.mat": {
+      "bytes": 32504,
+      "sha256": "d6172fb5add9868a2fb43d4af148bc72806e6fb7c5b96e33363e5efb1198bab5"
+    },
+    "SEED-VII/continuous_labels/15.mat": {
+      "bytes": 32520,
+      "sha256": "4e4516992ecc34bc052e4334c0ea04962aa52596c5b02192da24ce0717b9f6d3"
+    },
+    "SEED-VII/continuous_labels/16.mat": {
+      "bytes": 32504,
+      "sha256": "135fa766d65448c06bce96ef9273c1319aa39b5e901a792dd9bf595424ca978d"
+    },
+    "SEED-VII/continuous_labels/17.mat": {
+      "bytes": 32504,
+      "sha256": "d0b558c6db718e359e932a163a75c1d53821cdc54d18bce90d7f879252b9e8d4"
+    },
+    "SEED-VII/continuous_labels/18.mat": {
+      "bytes": 32504,
+      "sha256": "cee0abbff7bdd3d61df38a5f6615476232eecaa753862172003f69b0c2dbc23d"
+    },
+    "SEED-VII/continuous_labels/19.mat": {
+      "bytes": 32504,
+      "sha256": "e275acf76fecdb21c3aacb19fbfc1af7c59f9e3d443859b65931d6ec8d4f2f14"
+    },
+    "SEED-VII/continuous_labels/20.mat": {
+      "bytes": 32504,
+      "sha256": "297d9a63ddf72c7b8d9653c454ea200f65fdc7782e9d396ef4d9782388ef8e53"
+    }
+  }
+}

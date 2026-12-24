@@ -1,0 +1,37 @@
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Arial", "primaryColor": "#e8f0fe", "primaryBorderColor": "#2563eb", "lineColor": "#475569"}}}%%
+flowchart LR
+  subgraph A[MAET gốc — macro-F1 0.5483]
+    A0[EEG 62 × 5\nEye 33] --> A1[Full EEG flatten\n310 features]
+    A1 --> A2[MultiViewEmbedding\ntransform1 × transform2 gate]
+    A2 --> A3[EEG 5 tokens]
+    A0 --> A4[Eye MultiViewEmbedding\nEye 5 tokens]
+    A3 --> A5[CLS + type/position embeddings]
+    A4 --> A5
+    A5 --> A6[MAET blocks\nself-attention + modality MLP]
+    A6 --> A7[MAET Fusion\nadaptive EEG/Eye weighting]
+    A7 --> A8[Linear head\n7 classes]
+  end
+
+  subgraph B[MAET + Augmented Regional-Spectral Encoder — macro-F1 0.5639]
+    B0[EEG 62 × 5\nEye 33] --> B1[Full-input path\nflatten 310 → original MultiViewEmbedding]
+    B0 --> B2[Regional path\n6 scalp regions]
+    B2 --> B3[Per-band regional pooling\n5 frequency-band tokens]
+    B3 --> B4[Regional spatial gate\nbase × sigmoid gate]
+    B1 --> B5[Token concat\nfull token + regional token]
+    B4 --> B5
+    B5 --> B6[Projection back to\nMAET embedding dimension]
+    B0 --> B7[Eye MultiViewEmbedding\nEye 5 tokens]
+    B6 --> B8[CLS + type/position embeddings]
+    B7 --> B8
+    B8 --> B9[Original MAET blocks\nself-attention + modality MLP]
+    B9 --> B10[Original MAET Fusion]
+    B10 --> B11[Original Linear head\n7 classes]
+  end
+
+  A8 -. reference .-> R((0.5483))
+  B11 -. improved .-> W((0.5639\n+0.0156))
+
+  classDef ref fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+  classDef win fill:#dcfce7,stroke:#16a34a,color:#14532d
+  class A8,R ref
+  class B11,W win

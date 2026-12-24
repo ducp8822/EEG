@@ -1,0 +1,28 @@
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Arial", "primaryColor": "#e8f0fe", "primaryBorderColor": "#2563eb", "lineColor": "#475569"}}}%%
+flowchart LR
+  subgraph A[MAET đơn — macro-F1 0.5483]
+    A0[EEG: 62 × 5\nEye: 33] --> A1[MultiViewEmbedding\nEEG → 5 tokens\nEye → 5 tokens]
+    A1 --> A2[EEG CLS + Eye CLS\n+ type/position embeddings]
+    A2 --> A3[MAET blocks\nself-attention + modality MLP]
+    A3 --> A4[MAET Fusion\nscalar adaptive weighting]
+    A4 --> A5[Linear classifier\n7 classes]
+  end
+
+  subgraph B[GAT + MAET hybrid — macro-F1 0.4232]
+    B0[EEG: 62 × 5\nEye: 33] --> B1[MAET branch\nMultiViewEmbedding + MAET blocks]
+    B0 --> B2[Region branch\n6 regional nodes]
+    B2 --> B3[Region GAT blocks\n4-head edge attention × 3]
+    B1 --> B4[MAET embedding\nprojection → 64d]
+    B3 --> B5[GAT embedding\n64d]
+    B4 --> B6[Interaction fusion\nMAET, GAT, product, abs-difference]
+    B5 --> B6
+    B6 --> B7[MLP fusion head\n7 classes]
+  end
+
+  A5 -. reference .-> R((MAET baseline))
+  B7 -. lower score .-> L((−0.1251 macro-F1))
+
+  classDef good fill:#dcfce7,stroke:#16a34a,color:#14532d
+  classDef warn fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
+  class A5,R good
+  class B7,L warn

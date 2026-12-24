@@ -1,0 +1,20 @@
+# Dataset (SEED-VII is distributed under its own license) and generated cache
+/data/
+
+# Run artifacts
+/output/
+/logs/
+/app/runtime/
+*.pt
+
+# Local archives
+*.zip
+
+# Python / notebooks / tools
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+mlruns/
